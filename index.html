@@ -1,0 +1,57 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fffefb">
+<title>Qué pasa en Canvas · Prueba</title><meta name="description" content="Página de prueba: noticias enviadas desde el Buzón Canvas, sin tocar el sitio real.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fffefb;color:#171717;font-family:Inter,system-ui,sans-serif}
+.wrap{width:min(1000px,calc(100% - 32px));margin:auto}
+.testbar{background:#171717;color:#fff;font-size:.78rem;letter-spacing:.04em;text-align:center;padding:10px 12px}
+.testbar b{color:#E0A51E}
+.hero{padding:50px 0 32px;background:#f5f2eb}
+.k{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:#6d6a63}
+h1,h2{font-family:"Cormorant Garamond",serif;letter-spacing:-.02em}
+h1{font-size:clamp(2.6rem,6vw,4.2rem);line-height:.95;margin:8px 0 14px}
+.hero p{max-width:640px;line-height:1.6;font-size:1.02rem;color:#47443e}
+article{padding:44px 0;border-top:1px solid #ddd8cf}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#706d66}
+.meta .cat{color:#167E8C}
+h2{font-size:clamp(2.2rem,5vw,3.4rem);line-height:.95;margin:14px 0 20px}
+.copy{max-width:720px}
+.copy p{font-size:1rem;line-height:1.75;color:#34322f;margin:0 0 16px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0 6px}
+.shots img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border:1px solid #ddd8cf}
+@media(max-width:600px){.shots{grid-template-columns:1fr}.shots img{aspect-ratio:4/3}}
+footer{padding:30px 0 50px;color:#8a8578;font-size:.8rem;text-align:center}
+</style></head>
+<body>
+<div class="testbar">🧪 Página de <b>PRUEBA</b> — repo separado, no es el sitio real de Canvas. Se puede borrar cuando quieras.</div>
+<section class="hero"><div class="wrap"><div class="k">Qué pasa en Canvas · Prueba</div><h1>Lo que llegó al buzón.</h1><p>Estas dos noticias se enviaron desde el Buzón Canvas (fotos + texto desde el celular) y se armaron aquí automáticamente, sin tocar el sitio real todavía.</p></div></section>
+
+<article><div class="wrap">
+<div class="meta"><span class="cat">Estudio fotográfico</span><span>5 de julio, 2026</span><span>Canvas 90 · Metepec</span></div>
+<h2>Día del <span style="color:#167E8C">Padre</span></h2>
+<div class="copy">
+<p>La familia Díaz Vega estuvo este día haciendo fotos con nosotros. Su líder, su papá @vaisork, se dio la tarea de que hiciéramos fotos memorables con sus hijos de Star Wars. Fue un día en donde nos divertimos mucho tomando fotos y creando escenarios para esas fotografías, celebrando el Día del Padre.</p>
+<p>Estamos muy contentos de ver a un papá tan contento con sus hijos, y de haber hecho esta grandiosa sesión fotográfica. No olvidemos que todas estas fotos las hizo <a href="https://www.instagram.com/asis.marlo" target="_blank" rel="noopener">Asis Marlo</a> — recomendamos que vayan con ella, ya que es la fotógrafa oficial del Estudio Fotográfico de Canvas 90. Gracias @vaisork por venir a tomar estas grandiosas fotos.</p>
+</div>
+<div class="shots">
+<img src="img/papa-collage1.jpg" alt="Collage de fotomontajes de Star Wars con un papá y sus dos hijos usando sables de luz en distintos escenarios.">
+<img src="img/papa-collage2.jpg" alt="Collage de fotos de estudio de un papá con sus dos hijos con temática de Star Wars.">
+</div>
+</div></article>
+
+<article><div class="wrap">
+<div class="meta"><span class="cat">Holístico</span><span>2 de agosto, 2026</span><span>Canvas 90 · Metepec</span></div>
+<h2>Artes <span style="color:#E0A51E">marciales</span></h2>
+<div class="copy">
+<p>En el jardín de Canvas, el maestro Polo nos ayudó a dar clases durante toda la mañana. Es un maestro que lleva muchos años dando clases tanto en el Sportway como en la Catra de la colonia Jiménez Gallardo, y ahora nos invita a tomar clases dentro de Canvas 90.</p>
+<p>Su gran experiencia nos ayudó y nos enseñó: nos dio una presentación de tai chi, yoga y kung fu en los diferentes espacios que tenemos en Canvas. Un día donde pudimos ver la capacidad de artistas marciales de diferentes artes.</p>
+</div>
+<div class="shots">
+<img src="img/artes-yoga1.jpg" alt="Grupo de personas practicando yoga de pie con los brazos levantados en el jardín de Canvas 90.">
+<img src="img/artes-yoga2.jpg" alt="Personas estirando en tapetes de yoga durante la clase del maestro Polo en Canvas 90.">
+</div>
+</div></article>
+
+<footer>Prueba generada a partir del Buzón Canvas · <span id="d"></span></footer>
+<script>document.getElementById('d').textContent = new Date().toLocaleString('es-MX');</script>
+</body></html>
